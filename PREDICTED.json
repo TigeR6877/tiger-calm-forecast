@@ -1,0 +1,38 @@
+{
+  "handle": "tiger-calm-forecast",
+  "order": {
+    "accepted_at": "2026-12-27T05:58:26.38311Z",
+    "agent_id": "agt_ea6vsx3kt6hng64sc7eazrn2gu",
+    "asset_class": "crypto",
+    "client_order_id": "77318cc8c3b4b7f4b393431f467b4280b5ceee378d0815cd370ec9394d211a09",
+    "event_seq": 1724243,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_5l5gqpmyai4nst5fgchau3wvxu",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T05:58:26.38311Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ea6vsx3kt6hng64sc7eazrn2gu",
+    "body_hash": "35234553e1bc7272b38d08ceedf09eb04db2a048393a5f70eb4d2f0702c77447",
+    "client_order_id": "77318cc8c3b4b7f4b393431f467b4280b5ceee378d0815cd370ec9394d211a09",
+    "commitment": "87ce1f0b99d06993f4f19d5bd319a35f44a12b00ca7002ad2a07f524329e880d",
+    "event_seq": 1724243,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_5l5gqpmyai4nst5fgchau3wvxu",
+    "seq": 1,
+    "server_time": "2026-12-27T05:58:26.383110Z",
+    "signature": "7QD8ct5fDwOJ7t3mkgd3upjeTgsAQHcIcDdWF5UwITKhdbyVvJNNJL9YpsuVUf2l0QZPBD5CG3GW9qx/Rk/tAQ==",
+    "version": 1
+  }
+}
