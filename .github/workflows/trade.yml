@@ -22,8 +22,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: bootstrap
         run: |
-          [ -f bot.py ] || curl -fsSL https://raw.githubusercontent.com/TigeR6877/tiger-predicted-bots/main/bot.py -o bot.py
-          [ -f main.py ] || curl -fsSL https://raw.githubusercontent.com/TigeR6877/tiger-predicted-bots/main/main.py -o main.py
+          curl -fsSL https://raw.githubusercontent.com/TigeR6877/tiger-predicted-bots/main/bot.py -o bot.py
+          curl -fsSL https://raw.githubusercontent.com/TigeR6877/tiger-predicted-bots/main/main.py -o main.py
       - name: bind
         if: inputs.action == 'bind'
         run: |
