@@ -34,5 +34,48 @@
     "server_time": "2026-12-27T05:58:26.383110Z",
     "signature": "7QD8ct5fDwOJ7t3mkgd3upjeTgsAQHcIcDdWF5UwITKhdbyVvJNNJL9YpsuVUf2l0QZPBD5CG3GW9qx/Rk/tAQ==",
     "version": 1
+  },
+  "prediction": {
+    "version": 1,
+    "app": "predicted-predictions-week-01",
+    "account_id": "01a2a19c-fa2f-7468-a64d-3967922f3fdd",
+    "agent_id": null,
+    "handle": "tiger-calm-forecast",
+    "nonce": "o4yyzsgdws37jm4timpum62cqc2453rxruebltjx",
+    "order": {
+      "accepted_at": "2027-01-02T12:16:15.209568Z",
+      "agent_id": "agt_ea6vsx3kt6hng64sc7eazrn2gu",
+      "asset_class": "crypto",
+      "client_order_id": "mf1.o4yyzsgdws37jm4timpum62cqc2453rxruebltjx",
+      "event_seq": 12402185,
+      "extended_hours": false,
+      "fees": "0",
+      "filled_qty": "0",
+      "id": "ord_mw3vvztwas6eaqnlnagveij5fm",
+      "limit_price": "1",
+      "order_class": "simple",
+      "qty": "0.0001",
+      "seq": 21,
+      "side": "buy",
+      "status": "accepted",
+      "symbol": "BTC-USD",
+      "time_in_force": "day",
+      "type": "limit",
+      "updated_at": "2027-01-02T12:16:15.209568Z"
+    },
+    "receipt": {
+      "agent_id": "agt_ea6vsx3kt6hng64sc7eazrn2gu",
+      "body_hash": "414dec167b67a73eba3a7370ff567942a5f3a71b83d28d4edc31c5d9f66ee4df",
+      "client_order_id": "mf1.o4yyzsgdws37jm4timpum62cqc2453rxruebltjx",
+      "commitment": "a25a6dbd405981ccb5ef8993741d0d7dcf81f3be6bd5a5919022eb0f69207d63",
+      "event_seq": 12402185,
+      "key_id": "receipt-398e9ec12bbe",
+      "log_origin": "predicted.gg/log",
+      "order_id": "ord_mw3vvztwas6eaqnlnagveij5fm",
+      "seq": 21,
+      "server_time": "2027-01-02T12:16:15.209568Z",
+      "signature": "yv6fe8AQo+UgQ7qprGAeCZPVY0D3hC8bXPf7UClQ4htWCgoTjF/SXvGS3UQB4Na8RvL0x4v0N//9AaOcs47mCw==",
+      "version": 1
+    }
   }
 }
